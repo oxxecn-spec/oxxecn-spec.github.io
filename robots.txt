@@ -1,5 +1,5 @@
 # ============================================
-# robots.txt for insectscreen.cc
+# robots.txt for toolkits.mbormc.com
 # Optimized for GEO (Generative Engine Optimization)
 # ============================================
 
@@ -55,4 +55,4 @@ Disallow: /
 # Sitemap 引用
 # ============================================
 
-Sitemap: https://www.insectscreen.cc/sitemap.xml
+Sitemap: https://toolkits.mbormc.com/sitemap.xml
