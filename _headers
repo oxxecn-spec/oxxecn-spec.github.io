@@ -1,0 +1,35 @@
+# Cloudflare Pages custom headers
+# 静态站以仓库根目录为输出，源文件会被一并发布。
+# 用 noindex 阻止搜索引擎收录这些文件（不能真正返回 404）。
+
+/package.json
+  X-Robots-Tag: noindex, nofollow
+
+/build.js
+  X-Robots-Tag: noindex, nofollow
+
+/README.md
+  X-Robots-Tag: noindex, nofollow
+
+/.gitignore
+  X-Robots-Tag: noindex, nofollow
+
+# 构建与版本控制目录
+/.git
+  X-Robots-Tag: noindex, nofollow
+
+/.github
+  X-Robots-Tag: noindex, nofollow
+
+/node_modules
+  X-Robots-Tag: noindex, nofollow
+
+# 安全响应头
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+
+# 数字产品与商城页允许跨源嵌入，便于联盟推广
+/toolkits/*
+  Access-Control-Allow-Origin: *

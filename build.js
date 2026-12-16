@@ -18,9 +18,14 @@ const path = require('path');
 const ROOT = __dirname;
 const OUT = path.join(ROOT, 'dist');
 
+// 说明：
+// - package.json / build.js / README.md 属于构建工具，不应随站点发布
+// - _headers 是 Cloudflare Pages 的自定义响应头配置，必须留在输出目录中才生效，
+//   因此它不在排除清单里：输出到 dist/ 时会被复制进去，输出到仓库根目录时原地生效
 const EXCLUDED_NAMES = new Set([
   'dist', 'node_modules', '.git', '.github', '.gitignore',
   'package.json', 'package-lock.json', 'build.js', '.DS_Store', '.wrangler',
+  'README.md',
 ]);
 
 const EXCLUDED_EXTS = new Set(['.log']);
