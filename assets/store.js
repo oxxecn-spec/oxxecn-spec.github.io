@@ -324,9 +324,20 @@
         apply();
     }
 
-    document.addEventListener('DOMContentLoaded', function () {
+    function boot() {
         ensureCartUI();
         paint();
         initFilters();
-    });
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', boot);
+    } else {
+        boot();
+    }
+
+    /* 暴露给 brand.js：内容页的数字产品模块复用同一购物车 */
+    window.__mbormcAdd = addToCart;
+    window.__mbormcOpenCart = openCart;
+    window.__mbormcCATALOG = CATALOG;
 })();
