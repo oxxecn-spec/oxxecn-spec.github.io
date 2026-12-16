@@ -1,0 +1,10 @@
+{
+  "name": "mbormc-toolkit-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MBORMC Toolkit Store - static site. Source files live at the repo root; the build copies them into dist/ for Cloudflare Pages.",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "npx wrangler pages dev dist"
+  }
+}
