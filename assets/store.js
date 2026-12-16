@@ -6,7 +6,7 @@
     'use strict';
 
     var CART_KEY = 'mbormc_cart_v1';
-    var STORE_BASE = 'https://toolkits.mbormc.com';
+    var STORE_BASE = 'https://store.mbormc.com';
 
     /* ---------------- 商品数据（与页面价格同源） ---------------- */
     var CATALOG = [
