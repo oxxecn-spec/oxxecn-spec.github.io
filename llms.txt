@@ -1,14 +1,18 @@
-# MBORMC InsectScreen
+# MBORMC Toolkit Store
 
-> Custom mosquito screens and insect protection for windows and doors — made to measure, factory direct from Foshan, China. Pet-proof mesh, allergy filtration, thermal screens and no-drill DIY options, shipped worldwide with a 2-year DIY warranty.
+> Downloadable document toolkits for the window and screen trade. Six packs covering shop operations, factory production and QC, export paperwork, strategy handbooks and homeowner planning. Fillable PDF and Word/Excel files, printable on A4 and US Letter, instant download after checkout (Payhip), one-time payment.
 
 Contact: WhatsApp +86 135 3660 0067 · WeChat FSMBOR · info@mbormc.com
 
+## Store
+
+- [Shop all toolkits](https://toolkits.mbormc.com/shop.html): all six packs, filterable by audience and sortable by price, with a side-by-side comparison table.
+- [Home](https://toolkits.mbormc.com/): store landing page — hero, categories, product grid, trust factors, comparison table and FAQ.
+- [Compare all six](https://toolkits.mbormc.com/shop.html#compare)
+- [FAQ & delivery](https://toolkits.mbormc.com/shop.html#faq)
+
 ## Document toolkits
 
-Downloadable document packs for screen and window makers and for homeowners fitting their own screens. Fillable PDF and Word/Excel files, printable on A4 and US Letter. Instant download after checkout (Payhip).
-
-- [Toolkit directory](https://toolkits.mbormc.com/toolkits.html): all six packs, compared side by side.
 - [Local Window & Screen Shop Operation Kit](https://toolkits.mbormc.com/toolkits/shop-operation-kit.html): 13 forms — $97. All-in-one document templates for local window & screen shops, renovation contractors and dealers — front desk to after-sales, plus four homeowner self-use forms.
 - [Small-Medium Factory Production & QC Toolkit](https://toolkits.mbormc.com/toolkits/factory-qc-kit.html): 20 forms — $167. A production and quality control form set for small and mid-sized manufacturing workshops — order review through IQC, FAI, IPQC, FQC/OQC, non-conformance, 8D, CAPA, ECN and traceability.
 - [Large-Scale Window Factory Full-Process Management Suite](https://toolkits.mbormc.com/toolkits/large-scale-factory-suite.html): 43 forms — $247. Full-process management suite for large-scale window, screen and custom manufacturing factories — all of SKU 02, plus window-specific production records and the complete export document set.
@@ -27,7 +31,7 @@ Downloadable document packs for screen and window makers and for homeowners fitt
 
 ## Main pages
 
-- [Home](https://toolkits.mbormc.com/): custom insect screens and pet-proof protection.
+- [Home](https://toolkits.mbormc.com/): store landing page for document toolkits.
 - [Global sites](https://toolkits.mbormc.com/Global.html): our country and market pages.
 - [Contact](https://toolkits.mbormc.com/contact.html): WhatsApp, WeChat and email.
 - [Sitemap](https://toolkits.mbormc.com/sitemap.xml): every page on this site.

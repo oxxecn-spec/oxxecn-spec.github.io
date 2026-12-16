@@ -1,30 +1,28 @@
 #!/usr/bin/env python3
-"""重新生成 sitemap.xml（域名取自仓库根 CNAME）。
+"""重新生成 sitemap.xml。
 
 用法：
     python3 scripts/update_sitemap.py          # 生成并写入 sitemap.xml
     python3 scripts/update_sitemap.py --check  # 只校验，不写入
 
 说明：
-    站点自定义域名为 toolkits.mbormc.com，由仓库根目录的 CNAME 文件声明。
-    本脚本读取该文件作为 sitemap 的 base-url，保证与实际访问域名始终一致。
+    站点自定义域名为 toolkits.mbormc.com。
+    注意：仓库根目录不放 CNAME 文件 —— Cloudflare Pages 与 GitHub Pages 会争抢同一自定义域名，
+    存在 CNAME 时 Cloudflare Pages 构建持续失败。域名在此处以常量声明并与页面 canonical 保持一致。
 """
 import datetime
 import pathlib
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-CNAME = ROOT / "CNAME"
+HOST = "toolkits.mbormc.com"
 SITEMAP = ROOT / "sitemap.xml"
 PATTERNS = ("*.html", "news/*.html", "toolkits/*.html")
 EXCLUDE = {"/404.html", "/news/新建文本文档.txt"}
 
 
 def base_url():
-    if not CNAME.exists():
-        sys.exit("缺少 CNAME 文件，无法确定站点域名")
-    host = CNAME.read_text(encoding="utf-8").strip()
-    return f"https://{host}"
+    return f"https://{HOST}"
 
 
 def collect():

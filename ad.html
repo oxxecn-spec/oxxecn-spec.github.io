@@ -661,7 +661,7 @@
             }
         }
     </style>
-    <link rel="stylesheet" href="/assets/toolkit-promo.css">
+    <link rel="stylesheet" href="/assets/store.css">
 </head>
 <body>
 
@@ -675,30 +675,44 @@
     </div>
 </div>
 
-<nav class="navbar">
-    <div class="container nav-inner">
-        <a href="https://toolkits.mbormc.com/ad.html" class="logo">MBORMC</a>
-        <button class="menu-toggle" id="mobileMenuBtn" aria-label="Menu">☰</button>
-        <ul class="nav-links" id="navLinks">
-            <li><a href="#home">Inici</a></li>
-            <li><a href="#products">Muntanyes DIY</a></li>
-            <li><a href="#about">Sobre nosaltres</a></li>
-            <li><a href="#why">Per què MBORMC</a></li>
-            <li><a href="#inquiry">Sol·licitar pressupost</a></li>
-        <li><a href="/toolkits.html" style="color:var(--primary);font-weight:700;">Toolkits</a></li></ul>
-        <a href="https://wa.me/8613536600067" class="btn btn-dark" target="_blank" rel="noopener">📱 WhatsApp</a>
+<nav class="st-nav">
+    <div class="container st-nav-in">
+        <a href="/" class="st-brand">
+            <span class="st-brand-name">MBORMC <em>Toolkit Store</em></span>
+            <span class="st-brand-sub">Documents for the screen &amp; window trade</span>
+        </a>
+        <button class="st-burger" aria-label="Menu" aria-expanded="false">&#9776;</button>
+        <ul class="st-links" id="st-links">
+                        <li><a href="/shop.html">Shop</a></li>
+            <li><a href="/shop.html#categories">Who it&rsquo;s for</a></li>
+            <li><a href="/shop.html#compare">Compare</a></li>
+            <li><a href="/toolkits/complete-archive.html">Bundles</a></li>
+            <li><a href="/shop.html#faq">FAQ</a></li>
+            <li><a href="/news/news.html">Free Guides</a></li>
+        </ul>
+        <div class="st-nav-actions">
+            <button class="st-cart-btn" type="button" data-st-cart-open aria-label="Open cart">
+                <i class="fas fa-shopping-bag"></i> Cart
+                <span class="st-cart-count" data-empty="1">0</span>
+            </button>
+            <a class="st-btn st-btn-gold st-btn-sm" href="/shop.html">Browse the store</a>
+        </div>
     </div>
 </nav>
-<!-- ===== 数字产品入口条 ===== -->
-<div class="mbk-bar">
-    <div class="container mbk-bar-in">
-        <span class="mbk-bar-icon" aria-hidden="true"><i class="fas fa-file-alt"></i></span>
-        <span class="mbk-bar-text">
-            <strong>Dealing in screens, or quoting jobs every week?</strong>
-            <span>Thirteen forms — inquiry, measurement, quote, order, install, QC and after-sales.</span>
-        </span>
-        <a class="mbk-bar-cta" href="/toolkits.html">Browse the toolkits <span aria-hidden="true">&rarr;</span></a>
+<div class="st-announce">
+    <div class="container st-announce-in">
+        <span>Instant download after checkout</span>
+        <span class="st-dot">&bull;</span>
+        <span>Editable PDF &amp; Word &amp; Excel</span>
+        <span class="st-dot">&bull;</span>
+        <span>A4 &amp; US Letter</span>
+        <span class="st-dot">&bull;</span>
+        <span>One-time payment, yours for good</span>
+        <span class="st-dot">&bull;</span>
+        <a href="/shop.html">See all six toolkits &rarr;</a>
     </div>
+</div>
+
 </div>
 
 <section id="home" class="hero">
@@ -951,52 +965,84 @@
 </div>
 
 
-<!-- ===== 数字产品推广位（先实体产品，后数字产品） ===== -->
-<section class="mbk-promo" aria-label="Digital toolkits and custom screens">
-    <div class="container">
-        
-<!-- ===== 实体产品 CTA ===== -->
-<div class="mbk-phys">
-    <div class="mbk-phys-body">
-        <span class="mbk-eyebrow" style="color:#e3a018;">Custom screens, made to measure</span>
-        <h2>Need your own screen? Get a free quote in 24 hours.</h2>
-        <p>Pet-proof, allergy filtration, thermal and no-drill options &mdash; cut to your exact size in our Foshan factory, shipped worldwide with a 2-year DIY warranty. Send us the width and height on WhatsApp and we will price it.</p>
-    </div>
-    <div class="mbk-phys-actions">
-        <a class="mbk-btn mbk-btn-gold" href="https://wa.me/8613536600067?text=Hello%20MBORMC%2C%20I%20would%20like%20a%20quote%20for%20custom%20insect%20screens." target="_blank" rel="noopener">Get a free quote &rarr;</a>
-        <a class="mbk-btn mbk-btn-outline" href="/#products">Browse screens</a>
-    </div>
-</div>
 
-        <div class="mbk-kit">
-            <div class="mbk-kit-media">
-                <img src="/images/toolkits/shop-operation-kit.webp" alt="Local Window &amp; Screen Shop Operation Kit" loading="lazy" decoding="async" width="2048" height="2048">
-                <span class="mbk-kit-badge">Shop Kit</span>
-            </div>
-            <div class="mbk-kit-body">
-                <span class="mbk-eyebrow">Document toolkit for dealers &amp; installers</span>
-                <h3>The forms behind a day of work, already written.</h3>
-                <p>All-in-one document templates for local window &amp; screen shops, renovation contractors and dealers — front desk to after-sales, plus four homeowner self-use forms.</p>
-                <div class="mbk-kit-meta">
-                    <span class="mbk-price">$97</span>
-                    <span class="mbk-count">13 forms &middot; instant download &middot; A4 &amp; US Letter</span>
+
+<!-- ===== 商城推广位 ===== -->
+<section class="st-sec st-sec-alt" aria-label="Document toolkits">
+    <div class="container">
+        <div class="st-grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));">
+            <div>
+                <span class="st-eyebrow">For shops &amp; installers</span>
+                <h2 class="st-h2" style="font-size:clamp(20px,2.6vw,27px);">The forms behind a day of work, already written.</h2>
+                <p class="st-lead">All-in-one document templates for local window &amp; screen shops, renovation contractors and dealers — front desk to after-sales, plus four homeowner self-use forms.</p>
+                <div class="st-price-row" style="margin-top:18px;">
+                    <span class="st-price">$97</span>
+                    <span class="st-price-note">one-time &middot; 13 forms</span>
                 </div>
-                <div class="mbk-kit-actions">
-                    <a class="mbk-btn mbk-btn-gold" href="https://payhip.com/buy?link=ASu9w" target="_blank" rel="noopener">Buy $97</a>
-                    <a class="mbk-btn mbk-btn-light" href="/toolkits/shop-operation-kit.html">See what&rsquo;s inside</a>
-                    <a class="mbk-alt" href="/toolkits.html">See all six toolkits &rarr;</a>
+                <div class="st-card-actions" style="margin-top:16px;">
+                    <button class="st-btn st-btn-ghost st-btn-sm" type="button" data-st-add="shop-operation-kit">Add to cart</button>
+                    <a class="st-btn st-btn-gold st-btn-sm" href="https://payhip.com/buy?link=ASu9w" target="_blank" rel="noopener">Buy now</a>
+                </div>
+                <a class="st-btn st-btn-sm" style="margin-top:14px;padding-left:0;" href="/toolkits/shop-operation-kit.html">See what&rsquo;s inside &rarr;</a>
+            </div>
+            <div class="st-card" style="border:0;box-shadow:none;background:transparent;">
+                <div class="st-card-media" style="border-radius:14px;">
+                    <img src="/images/toolkits/shop-operation-kit.webp" alt="Local Window &amp; Screen Shop Operation Kit" loading="lazy" decoding="async" width="2048" height="2048">
+                    <span class="st-card-flag">Start here</span>
                 </div>
             </div>
         </div>
+        <div class="st-center" style="margin-top:28px;">
+            <a class="st-btn st-btn-navy" href="/shop.html">Compare all six toolkits &rarr;</a>
+        </div>
     </div>
 </section>
-<footer class="footer">
+<footer class="st-foot">
     <div class="container">
-        <p>© 2025 MBORMC® — Fabricant de mosquiteres DIY per a Andorra i el món</p>
-        <p class="footer-address">Preu directe de fàbrica · Enviament mundial · Garantia de 2 anys</p>
-        <p><a href="#home">Inici</a> | <a href="#products">Productes</a> | <a href="#inquiry">Contacte</a> | <a href="https://toolkits.mbormc.com/sitemap.xml">Mapa del lloc</a> | <a href="https://toolkits.mbormc.com/Global.html">Lloc global</a></p>
+        <div class="st-foot-grid">
+            <div class="st-foot-brand">
+                <h4>MBORMC Toolkit Store</h4>
+                <p>Ready-made document packs for the window and screen trade &mdash; shop operations, factory QC, export paperwork, strategy handbooks and a homeowner planning kit. Fillable, printable and yours for good.</p>
+                <div class="st-foot-contact">
+                    <div><i class="fas fa-comments"></i> <a href="https://wa.me/8613536600067" target="_blank" rel="noopener">WhatsApp +86 135 3660 0067</a></div>
+                    <div><i class="fas fa-envelope"></i> <a href="mailto:info@mbormc.com">info@mbormc.com</a></div>
+                    <div><i class="fas fa-industry"></i> <a href="https://www.mbormc.cn" target="_blank" rel="noopener">MBORMC &middot; 曼伯&egrave;羅 &nbsp;&larr; Chinese site</a></div>
+                </div>
+            </div>
+            <div>
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="/shop.html">All toolkits</a></li>
+                    <li><a href="/toolkits/homeowner-diy-kit.html">For homeowners</a></li>
+                    <li><a href="/toolkits/shop-operation-kit.html">For shops &amp; dealers</a></li>
+                    <li><a href="/toolkits/factory-qc-kit.html">For factories</a></li>
+                    <li><a href="/toolkits/large-scale-factory-suite.html">For export</a></li>
+                    <li><a href="/toolkits/master-bundle.html">Strategy handbooks</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Help</h4>
+                <ul>
+                    <li><a href="/shop.html#faq">FAQ &amp; delivery</a></li>
+                    <li><a href="/shop.html#compare">Compare all six</a></li>
+                    <li><a href="/news/news.html">Free DIY guides</a></li>
+                    <li><a href="/sitemap.xml">Sitemap</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>More</h4>
+                <ul>
+                    <li><a href="/Global.html">Global sites</a></li>
+                    <li><a href="https://www.mbormc.cn" target="_blank" rel="noopener">中文站</a></li>
+                    <li><a href="https://wa.me/8613536600067" target="_blank" rel="noopener">Contact us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="st-foot-bottom">
+            <span>&copy; 2025 MBORMC &middot; 曼伯&egrave;羅 &mdash; Toolkit Store. All documents licensed for unlimited internal use.</span>
+            <span><a href="/sitemap.xml">Sitemap</a> &middot; <a href="/Global.html">Global sites</a></span>
+        </div>
     </div>
-<p><a href="/toolkits.html">Document Toolkits</a> | <a href="/sitemap.xml">Sitemap</a> | <a href="/Global.html">Global sites</a></p>
 </footer>
 
 <script>
@@ -1025,5 +1071,6 @@
     const wechatFloating = document.getElementById('wechatFloatingBtn');
     if(wechatFloating) wechatFloating.addEventListener('click', copyWechat);
 </script>
+  <script src="/assets/store.js" defer></script>
 </body>
 </html>
