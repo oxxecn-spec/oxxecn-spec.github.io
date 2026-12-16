@@ -6,7 +6,7 @@
     'use strict';
 
     var CART_KEY = 'mbormc_cart_v1';
-    var STORE_BASE = 'https://toolkits.mbormc.com';
+    var STORE_BASE = 'https://store.mbormc.com';
 
     /* ---------------- 商品数据（与页面价格同源） ---------------- */
     var CATALOG = [
@@ -324,9 +324,20 @@
         apply();
     }
 
-    document.addEventListener('DOMContentLoaded', function () {
+    function boot() {
         ensureCartUI();
         paint();
         initFilters();
-    });
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', boot);
+    } else {
+        boot();
+    }
+
+    /* 暴露给 brand.js：内容页的数字产品模块复用同一购物车 */
+    window.__mbormcAdd = addToCart;
+    window.__mbormcOpenCart = openCart;
+    window.__mbormcCATALOG = CATALOG;
 })();

@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "mbormc2345",
+  "name": "mbormc-store",
   "compatibility_date": "2026-07-15",
   "observability": {
     "enabled": true
