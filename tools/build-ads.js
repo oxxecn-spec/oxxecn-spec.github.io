@@ -349,8 +349,8 @@ function buildIndex(manifest, ctx) {
     const styles = stylesMod.order;
     const formats = formatsMod.order;
     const styleLabel = {
-        hero: '品牌横卡 600×340', square: '社交方卡 1080×1080', strip: '极简文字条',
-        compare: '双栏对比卡 600×280', grid: '全目录网格', embed: '通用嵌入组件'
+        hero: '品牌横卡 600×340', square: '社交方卡 1080×1080', strip: '极简文字条 560',
+        compare: '双栏对比卡 600×300', grid: '全目录网格 600×560', embed: '通用嵌入组件 520×132'
     };
     const formatLabel = {
         email: '邮件 HTML', social: '社交图片 + 配文', text: '纯文本',
