@@ -3,622 +3,215 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>404 · Page Not Found | MBORMC Insect Screens</title>
-    <meta name="description" content="404 error – The page you are looking for seems to have flown away. Explore MBORMC custom insect screens and DIY mosquito nets for your home.">
-    <link rel="canonical" href="https://toolkits.mbormc.com/404">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <style>
-        /* ===== 完整保留首页样式体系 ===== */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+    <title>404 · Page Not Found — MBORMC</title>
+    <meta name="description" content="The page you are looking for is not here. Browse MBORMC custom insect screens and the six digital document toolkits.">
+    <link rel="canonical" href="https://toolkits.mbormc.com/404.html">
 
-        body {
-            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-            background: #ffffff;
-            color: #1e2a3a;
-            line-height: 1.5;
-            scroll-behavior: smooth;
-            overflow-y: auto;
-        }
-
-        html {
-            overflow-y: auto;
-        }
-
-        :root {
-            --primary: #e3a018;
-            --primary-dark: #c68912;
-            --dark: #1e2a3a;
-            --gray-light: #f8fafc;
-            --gray-border: #e2e8f0;
-            --text-muted: #475569;
-            --shadow-sm: 0 1px 2px rgba(0,0,0,0.04);
-            --shadow-md: 0 8px 20px rgba(0,0,0,0.06);
-            --radius: 1rem;
-        }
-
-        .container {
-            max-width: 1280px;
-            margin: 0 auto;
-            padding: 0 1.5rem;
-        }
-
-        /* navigation */
-        .navbar {
-            background: white;
-            box-shadow: var(--shadow-sm);
-            position: sticky;
-            top: 0;
-            z-index: 100;
-        }
-        .nav-inner {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 1rem 0;
-            flex-wrap: wrap;
-        }
-        .logo {
-            font-size: 1.6rem;
-            font-weight: 800;
-            text-decoration: none;
-            color: var(--dark);
-            letter-spacing: -0.3px;
-        }
-        .nav-links {
-            display: flex;
-            gap: 2rem;
-            list-style: none;
-        }
-        .nav-links a {
-            text-decoration: none;
-            font-weight: 500;
-            color: var(--dark);
-            transition: color 0.2s;
-        }
-        .nav-links a:hover {
-            color: var(--primary);
-        }
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            background: var(--primary);
-            color: #1e2a3a;
-            font-weight: 600;
-            padding: 0.6rem 1.4rem;
-            border-radius: 2.5rem;
-            text-decoration: none;
-            transition: all 0.2s;
-            border: none;
-            cursor: pointer;
-        }
-        .btn-outline {
-            background: transparent;
-            border: 1.5px solid var(--primary);
-            color: var(--primary-dark);
-        }
-        .btn-outline:hover {
-            background: var(--primary);
-            color: #1e2a3a;
-        }
-        .btn-dark {
-            background: var(--dark);
-            color: white;
-        }
-        .btn-dark:hover {
-            background: #2d3e50;
-            transform: translateY(-2px);
-        }
-        .btn:hover {
-            transform: translateY(-2px);
-            background: var(--primary-dark);
-        }
-
-        /* hero 基础样式用于404模块 */
-        .hero {
-            background: linear-gradient(120deg, #fffaf2 0%, #ffffff 100%);
-            padding: 4rem 0 3.5rem;
-        }
-
-        .section-head {
-            text-align: center;
-            margin-bottom: 3rem;
-        }
-        .section-head h2 {
-            font-size: 2rem;
-            margin-bottom: 0.75rem;
-        }
-
-        /* 404 专用动画 */
-        @keyframes floatInsect {
-            0% { transform: translateY(0px) rotate(0deg); }
-            50% { transform: translateY(-12px) rotate(4deg); }
-            100% { transform: translateY(0px) rotate(0deg); }
-        }
-        .floating-mosquito {
-            animation: floatInsect 3s ease-in-out infinite;
-            display: inline-block;
-        }
-
-        /* 快速帮助卡片 */
-        .help-links {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 1rem;
-            margin-top: 2rem;
-        }
-        .help-card {
-            background: white;
-            border-radius: 2rem;
-            padding: 0.5rem 1.2rem;
-            border: 1px solid var(--gray-border);
-            text-decoration: none;
-            font-weight: 500;
-            color: var(--dark);
-            transition: all 0.2s;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            font-size: 0.9rem;
-        }
-        .help-card:hover {
-            border-color: var(--primary);
-            background: var(--gray-light);
-            color: var(--primary-dark);
-            transform: translateY(-2px);
-        }
-
-        /* 自动跳转提示 */
-        .redirect-notice {
-            margin-top: 1.8rem;
-            font-size: 0.95rem;
-            color: var(--text-muted);
-            background: rgba(227, 160, 24, 0.08);
-            padding: 0.6rem 1.6rem;
-            border-radius: 2.5rem;
-            display: inline-block;
-            backdrop-filter: blur(2px);
-        }
-        .redirect-notice i {
-            color: var(--primary);
-            margin-right: 0.5rem;
-        }
-
-        /* responsive */
-        @media (max-width: 768px) {
-            .floating-contact {
-                right: 10px;
-                gap: 8px;
-            }
-            .contact-icon {
-                width: 42px;
-                height: 42px;
-                font-size: 1.3rem;
-            }
-            .nav-links {
-                display: none;
-                width: 100%;
-                flex-direction: column;
-                gap: 1rem;
-                padding: 1rem 0;
-            }
-            .nav-links.show {
-                display: flex;
-            }
-            .menu-toggle {
-                display: block;
-            }
-            .hero h1 {
-                font-size: 2rem;
-            }
-            .hero-stats {
-                flex-wrap: wrap;
-                gap: 1rem;
-            }
-            .contact-links {
-                flex-direction: column;
-                gap: 0.8rem;
-            }
-            .logo {
-                font-size: 1.3rem;
-            }
-        }
-
-        /* 浮动联系按钮 */
-        .floating-contact {
-            position: fixed;
-            right: 20px;
-            top: 50%;
-            transform: translateY(-50%);
-            z-index: 1000;
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-        }
-        .contact-icon {
-            width: 50px;
-            height: 50px;
-            background: #f1f5f9;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-            transition: all 0.2s ease;
-            cursor: pointer;
-            text-decoration: none;
-            font-size: 1.6rem;
-            color: #1e2a3a;
-        }
-        .contact-icon:hover {
-            transform: scale(1.05);
-            box-shadow: 0 6px 16px rgba(0,0,0,0.2);
-        }
-        .contact-icon.whatsapp:hover { background: #25D366; color: white; }
-        .contact-icon.wechat:hover { background: #07C160; color: white; }
-
-        /* 底部样式 */
-        .contact-bar {
-            background: var(--gray-light);
-            padding: 1.5rem 0;
-            text-align: center;
-            border-top: 1px solid var(--gray-border);
-        }
-        .contact-links {
-            display: flex;
-            justify-content: center;
-            gap: 2rem;
-            flex-wrap: wrap;
-        }
-        .contact-links a, .contact-links span {
-            text-decoration: none;
-            font-weight: 600;
-            color: var(--dark);
-            display: inline-flex;
-            align-items: center;
-            gap: 0.4rem;
-        }
-        .contact-links a:hover {
-            color: var(--primary);
-        }
-
-        .footer {
-            background: #0f172a;
-            color: #94a3b8;
-            padding: 2rem 0 1.5rem;
-            text-align: center;
-        }
-        .footer a {
-            color: var(--primary);
-            text-decoration: none;
-        }
-        .footer-address {
-            font-size: 0.85rem;
-            margin-top: 0.8rem;
-        }
-        .menu-toggle {
-            display: none;
-            background: none;
-            border: none;
-            font-size: 1.6rem;
-            cursor: pointer;
-        }
-
-        /* 404 主区域额外增强 */
-        .error-msg {
-            font-size: 1.2rem;
-            color: var(--text-muted);
-            max-width: 550px;
-            margin: 1rem auto;
-        }
-        .big-404 {
-            font-size: clamp(6rem, 18vw, 12rem);
-            font-weight: 800;
-            background: linear-gradient(135deg, #1e2a3a, #e3a018, #c68912);
-            background-clip: text;
-            -webkit-background-clip: text;
-            color: transparent;
-            letter-spacing: -0.02em;
-            line-height: 1;
-            margin: 0.5rem 0;
-            text-shadow: 0 5px 15px rgba(0,0,0,0.05);
-        }
-        .bug-icon {
-            font-size: 3.2rem;
-            color: var(--primary);
-            opacity: 0.7;
-            margin: 0 0.2rem;
-        }
-        .btn-group-404 {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 1.2rem;
-            margin-top: 2rem;
-        }
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/assets/brand.css">
     <link rel="stylesheet" href="/assets/store.css">
 </head>
 <body>
-
-<!-- === 浮动联系 (完全保留首页样式) === -->
-<div class="floating-contact">
-    <a href="https://wa.me/8613536600067" class="contact-icon whatsapp" target="_blank" rel="noopener" title="WhatsApp">
-        <i class="fab fa-whatsapp"></i>
-    </a>
-    <div class="contact-icon wechat" id="wechatFloatingBtn" title="WeChat (click to copy)">
-        <i class="fab fa-weixin"></i>
+<div class="mb-topbar">
+    <div class="container mb-topbar-in">
+        <span>Foshan factory &middot; Direct export &middot; Shipped worldwide</span>
+        <div class="mb-topbar-links">
+            <a href="/shop.html">Digital toolkits</a>
+            <a href="https://wa.me/8613536600067" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
     </div>
 </div>
-
-<!-- === 导航栏 (链接均指向首页及锚点, 保持风格) === -->
-<nav class="st-nav">
-    <div class="container st-nav-in">
-        <a href="/" class="st-brand">
-            <span class="st-brand-name">MBORMC <em>Toolkit Store</em></span>
-            <span class="st-brand-sub">Documents for the screen &amp; window trade</span>
+<nav class="mb-nav">
+    <div class="container mb-nav-in">
+        <a href="/" class="mb-brand">
+            <span class="mb-brand-name">MBORMC <em>Screens</em></span>
+            <span class="mb-brand-sub">Made to measure &middot; Factory direct</span>
         </a>
-        <button class="st-burger" aria-label="Menu" aria-expanded="false">&#9776;</button>
-        <ul class="st-links" id="st-links">
-                        <li><a href="/shop.html">Shop</a></li>
-            <li><a href="/shop.html#categories">Who it&rsquo;s for</a></li>
-            <li><a href="/shop.html#compare">Compare</a></li>
-            <li><a href="/toolkits/complete-archive.html">Bundles</a></li>
-            <li><a href="/shop.html#faq">FAQ</a></li>
-            <li><a href="/news/news.html">Free Guides</a></li>
-        </ul>
-        <div class="st-nav-actions">
+        <div class="mb-links">
+            <a href="/">Screens</a>
+            <a href="/shop.html" class="is-on">Products</a>
+            <a href="/toolkits.html">Toolkits</a>
+            <a href="/articles.html">Guides</a>
+            <a href="/about.html">About</a>
+        </div>
+        <div class="mb-nav-actions">
             <button class="st-cart-btn" type="button" data-st-cart-open aria-label="Open cart">
-                <i class="fas fa-shopping-bag"></i> Cart
+                <i class="fas fa-shopping-bag"></i>
                 <span class="st-cart-count" data-empty="1">0</span>
             </button>
-            <a class="st-btn st-btn-gold st-btn-sm" href="/shop.html">Browse the store</a>
+            <a class="mb-btn mb-btn-primary mb-btn-sm" href="https://wa.me/8613536600067" target="_blank" rel="noopener">Get a quote</a>
+            <button class="mb-burger" type="button" aria-label="Menu">&#9776;</button>
         </div>
     </div>
 </nav>
-<div class="st-announce">
-    <div class="container st-announce-in">
-        <span>Instant download after checkout</span>
-        <span class="st-dot">&bull;</span>
-        <span>Editable PDF &amp; Word &amp; Excel</span>
-        <span class="st-dot">&bull;</span>
-        <span>A4 &amp; US Letter</span>
-        <span class="st-dot">&bull;</span>
-        <span>One-time payment, yours for good</span>
-        <span class="st-dot">&bull;</span>
-        <a href="/shop.html">See all six toolkits &rarr;</a>
-    </div>
-</div>
-
-<!-- === 404 核心错误区域 (沿用首页柔和背景，风格统一) === -->
-<section class="hero" style="padding: 5rem 0 6rem;">
-    <div class="container" style="text-align: center; max-width: 800px;">
-        <!-- 徽章(类似首页hero-badge) -->
-        <span class="hero-badge" style="display: inline-block; background: var(--primary); padding: 0.2rem 0.9rem; border-radius: 2rem; font-size: 0.8rem; font-weight: 700; margin-bottom: 1rem;">
-            <i class="fas fa-map-signs"></i> 404 · Navigation Lost
-        </span>
-        
-        <!-- 动态昆虫图标 + 大数字 -->
-        <div class="floating-mosquito">
-            <i class="fas fa-mosquito bug-icon"></i>
-            <i class="fas fa-fly bug-icon" style="font-size: 2.8rem;"></i>
-        </div>
-        <div class="big-404">404</div>
-        
-        <h2 style="font-size: 1.9rem; font-weight: 700; color: var(--dark); margin-top: 0.5rem;">
-            Oops! That page flew away.
-        </h2>
-        <div class="error-msg">
-            <i class="fas fa-leaf" style="color: var(--primary-dark); margin-right: 6px;"></i> 
-            It seems the insect screen you’re looking for is either removed, renamed, or never existed.  
-            But don’t worry — we still have the perfect DIY mosquito net for your windows & doors.
-        </div>
-        
-        <!-- 主要操作按钮组 -->
-        <div class="btn-group-404">
-            <a href="/" class="btn">
-                <i class="fas fa-home"></i> Back to Homepage
-            </a>
-            <a href="/#products" class="btn btn-outline">
-                <i class="fas fa-grip"></i> Browse DIY Screens
-            </a>
-            <a href="https://wa.me/8613536600067" class="btn btn-dark" target="_blank">
-                <i class="fab fa-whatsapp"></i> Live Support
-            </a>
-        </div>
-        
-        <!-- 自动跳转提示 -->
-        <div class="redirect-notice">
-            <i class="fas fa-arrow-right"></i> You will be redirected to the homepage in <span id="countdown">3</span> seconds.
-        </div>
-        
-        <!-- 快速帮助卡片列表: 常用产品/服务直达 (提升用户体验) -->
-        <div style="margin-top: 3rem;">
-            <p style="font-weight: 500; margin-bottom: 1rem; color: var(--dark);">
-                <i class="fas fa-lightbulb" style="color: var(--primary);"></i>  Need help? Try these popular sections:
-            </p>
-            <div class="help-links">
-                <a href="/#products" class="help-card"><i class="fas fa-diy"></i> DIY Installation Kits</a>
-                <a href="/#inquiry" class="help-card"><i class="fas fa-calculator"></i> Request Custom Quote</a>
-                <a href="/#why" class="help-card"><i class="fas fa-shipping-fast"></i> Global Shipping Info</a>
-                <a href="#" id="wechatHelpBtn" class="help-card"><i class="fab fa-weixin"></i> WeChat: FSMBOR</a>
-                <a href="mailto:dporo@qq.com" class="help-card"><i class="fas fa-envelope"></i> dporo@qq.com</a>
-            </div>
-        </div>
-        
-        <!-- 有趣小手绘分割 / 增加品牌关键词 -->
-        <div style="margin-top: 3rem; border-top: 1px solid var(--gray-border); padding-top: 1.8rem;">
-            <p style="font-size: 0.85rem; color: var(--text-muted);">
-                <i class="fas fa-check-circle" style="color: var(--primary);"></i> Custom insect screens for UK, USA, Australia, Japan, Europe & worldwide<br>
-                Retractable screens · Folding doors · Magnetic curtains · Velcro DIY nets
-            </p>
+<section class="mb-sec">
+    <div class="container mb-center">
+        <span class="mb-eyebrow">404</span>
+        <h1 style="font-size:clamp(30px,5vw,52px);">This page has flown away.</h1>
+        <p class="mb-lead" style="margin:0 auto 26px;">The page you were looking for is not here. Try the screen catalogue, or browse the six document toolkits.</p>
+        <div class="mb-cta-btns">
+            <a class="mb-btn mb-btn-primary mb-btn-lg" href="/">Back to screens</a>
+            <a class="mb-btn mb-btn-ghost mb-btn-lg" href="/shop.html">Browse toolkits</a>
         </div>
     </div>
 </section>
-
-<!-- === 底部联系栏 (完全保留首页风格) === -->
-<div class="contact-bar">
+<section class="mb-sec mb-sec-alt" aria-label="Digital toolkits">
     <div class="container">
-        <div class="contact-links">
-            <a href="https://wa.me/8613536600067" target="_blank" rel="noopener">📱 WhatsApp: +86 135 3660 0067</a>
-            <a href="#" id="wechatCopyBtn" style="cursor: pointer;">💬 WeChat: FSMBOR (click to copy)</a>
-            <a href="mailto:info@mbormc.com">✉️ info@mbormc.com</a>
-            <span>📍 MBORMC Production Base, Dali Town, Nanhai District, Foshan, Guangdong, China</span>
-        </div>
-    </div>
-</div>
-
-<!-- === 页脚 === -->
-
-<!-- ===== 商城推广位 ===== -->
-<section class="st-sec st-sec-alt" aria-label="Document toolkits">
-    <div class="container">
-        <div class="st-grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));">
+      <div class="mb-sec-head mb-center" style="margin-bottom:30px;">
+        <span class="mb-eyebrow is-gold">Digital toolkits</span>
+        <h2 style="font-size:clamp(21px,2.8vw,30px);">The complete catalogue.</h2>
+        <p class="mb-lead" style="font-size:15px;">Six downloadable document packs for window and screen makers &mdash; from $27, instant download.</p>
+      </div>
+      <div class="mb-tk-light-grid">
+        <div class="mb-tk-lite">
+          <span class="mb-tk-code">SKU 05 &middot; For homeowners</span>
+          <h3>Homeowner Window &amp; Screen DIY Planning Kit</h3>
+          <p>A planning kit for private homeowners — inventory, measurement, material selection, quote comparison, budget, contract review, acceptance and warranty.</p>
+          <div class="mb-tk-lite-foot">
             <div>
-                <span class="st-eyebrow">For homeowners</span>
-                <h2 class="st-h2" style="font-size:clamp(20px,2.6vw,27px);">Fitting your own screens? The paperwork is already written for you.</h2>
-                <p class="st-lead">A planning kit for private homeowners — inventory, measurement, material selection, quote comparison, budget, contract review, acceptance and warranty.</p>
-                <div class="st-price-row" style="margin-top:18px;">
-                    <span class="st-price">$27</span>
-                    <span class="st-price-note">one-time &middot; 12 worksheets</span>
-                </div>
-                <div class="st-card-actions" style="margin-top:16px;">
-                    <button class="st-btn st-btn-ghost st-btn-sm" type="button" data-st-add="homeowner-diy-kit">Add to cart</button>
-                    <a class="st-btn st-btn-gold st-btn-sm" href="https://payhip.com/buy?link=PiEtl" target="_blank" rel="noopener">Buy now</a>
-                </div>
-                <a class="st-btn st-btn-sm" style="margin-top:14px;padding-left:0;" href="/toolkits/homeowner-diy-kit.html">See what&rsquo;s inside &rarr;</a>
+              <span class="mb-tk-lite-price">$27</span>
+              <div class="mb-tk-count" style="color:var(--mb-muted);">12 worksheets</div>
             </div>
-            <div class="st-card" style="border:0;box-shadow:none;background:transparent;">
-                <div class="st-card-media" style="border-radius:14px;">
-                    <img src="/images/toolkits/homeowner-diy-kit.webp" alt="Homeowner Window &amp; Screen DIY Planning Kit" loading="lazy" decoding="async" width="2048" height="2048">
-                    <span class="st-card-flag">For homeowners</span>
-                </div>
+            <div class="mb-tk-lite-btns">
+              <button class="mb-btn mb-btn-ghost mb-btn-sm" type="button" data-mb-add="homeowner-diy-kit">Add</button>
+              <a class="mb-btn mb-btn-gold mb-btn-sm" href="https://payhip.com/buy?link=PiEtl" target="_blank" rel="noopener">Buy</a>
             </div>
+          </div>
         </div>
-        <div class="st-center" style="margin-top:28px;">
-            <a class="st-btn st-btn-navy" href="/shop.html">Compare all six toolkits &rarr;</a>
+        <div class="mb-tk-lite">
+          <span class="mb-tk-code">SKU 01 &middot; Start here</span>
+          <h3>Local Window &amp; Screen Shop Operation Kit</h3>
+          <p>All-in-one document templates for local window &amp; screen shops, renovation contractors and dealers — front desk to after-sales, plus four homeowner self-use forms.</p>
+          <div class="mb-tk-lite-foot">
+            <div>
+              <span class="mb-tk-lite-price">$97</span>
+              <div class="mb-tk-count" style="color:var(--mb-muted);">13 forms</div>
+            </div>
+            <div class="mb-tk-lite-btns">
+              <button class="mb-btn mb-btn-ghost mb-btn-sm" type="button" data-mb-add="shop-operation-kit">Add</button>
+              <a class="mb-btn mb-btn-gold mb-btn-sm" href="https://payhip.com/buy?link=ASu9w" target="_blank" rel="noopener">Buy</a>
+            </div>
+          </div>
         </div>
+        <div class="mb-tk-lite">
+          <span class="mb-tk-code">SKU 02 &middot; ISO quality</span>
+          <h3>Small-Medium Factory Production &amp; QC Toolkit</h3>
+          <p>A production and quality control form set for small and mid-sized manufacturing workshops — order review through IQC, FAI, IPQC, FQC/OQC, non-conformance, 8D, CAPA, ECN and traceability.</p>
+          <div class="mb-tk-lite-foot">
+            <div>
+              <span class="mb-tk-lite-price">$167</span>
+              <div class="mb-tk-count" style="color:var(--mb-muted);">20 forms</div>
+            </div>
+            <div class="mb-tk-lite-btns">
+              <button class="mb-btn mb-btn-ghost mb-btn-sm" type="button" data-mb-add="factory-qc-kit">Add</button>
+              <a class="mb-btn mb-btn-gold mb-btn-sm" href="https://payhip.com/buy?link=K1qh2" target="_blank" rel="noopener">Buy</a>
+            </div>
+          </div>
+        </div>
+        <div class="mb-tk-lite">
+          <span class="mb-tk-code">SKU 03 &middot; For export</span>
+          <h3>Large-Scale Window Factory Full-Process Management Suite</h3>
+          <p>Full-process management suite for large-scale window, screen and custom manufacturing factories — all of SKU 02, plus window-specific production records and the complete export document set.</p>
+          <div class="mb-tk-lite-foot">
+            <div>
+              <span class="mb-tk-lite-price">$247</span>
+              <div class="mb-tk-count" style="color:var(--mb-muted);">43 forms</div>
+            </div>
+            <div class="mb-tk-lite-btns">
+              <button class="mb-btn mb-btn-ghost mb-btn-sm" type="button" data-mb-add="large-scale-factory-suite">Add</button>
+              <a class="mb-btn mb-btn-gold mb-btn-sm" href="https://payhip.com/buy?link=rYKV0" target="_blank" rel="noopener">Buy</a>
+            </div>
+          </div>
+        </div>
+        <div class="mb-tk-lite">
+          <span class="mb-tk-code">SKU 04 &middot; Best value</span>
+          <h3>Global Window &amp; Screen Industry Master Bundle</h3>
+          <p>The industry master bundle — all 43 business forms from the shop, factory and export chain, plus five strategy handbooks for climate-zone material selection, dealer evaluation and digital acquisition.</p>
+          <div class="mb-tk-lite-foot">
+            <div>
+              <span class="mb-tk-lite-price">$327</span>
+              <div class="mb-tk-count" style="color:var(--mb-muted);">43 forms + 5 guides</div>
+            </div>
+            <div class="mb-tk-lite-btns">
+              <button class="mb-btn mb-btn-ghost mb-btn-sm" type="button" data-mb-add="master-bundle">Add</button>
+              <a class="mb-btn mb-btn-gold mb-btn-sm" href="https://payhip.com/buy?link=lyNP6" target="_blank" rel="noopener">Buy</a>
+            </div>
+          </div>
+        </div>
+        <div class="mb-tk-lite">
+          <span class="mb-tk-code">SKU 06 &middot; All 5 · save 42%</span>
+          <h3>Complete Archive — All 5 Toolkits</h3>
+          <p>Every toolkit in one bundle — shop operations, factory QC, full-process export, strategy handbooks and homeowner planning. Save 42%.</p>
+          <div class="mb-tk-lite-foot">
+            <div>
+              <span class="mb-tk-lite-price">$497</span>
+              <div class="mb-tk-count" style="color:var(--mb-muted);">5 kits · 60 documents</div>
+            </div>
+            <div class="mb-tk-lite-btns">
+              <button class="mb-btn mb-btn-ghost mb-btn-sm" type="button" data-mb-add="complete-archive">Add</button>
+              <a class="mb-btn mb-btn-gold mb-btn-sm" href="https://payhip.com/buy?link=mw13Z" target="_blank" rel="noopener">Buy</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mb-center" style="margin-top:26px;">
+        <a class="mb-btn mb-btn-navy" href="/shop.html">Compare all six toolkits &rarr;</a>
+      </div>
     </div>
 </section>
-<footer class="st-foot">
+<footer class="mb-foot">
     <div class="container">
-        <div class="st-foot-grid">
-            <div class="st-foot-brand">
-                <h4>MBORMC Toolkit Store</h4>
-                <p>Ready-made document packs for the window and screen trade &mdash; shop operations, factory QC, export paperwork, strategy handbooks and a homeowner planning kit. Fillable, printable and yours for good.</p>
-                <div class="st-foot-contact">
-                    <div><i class="fas fa-comments"></i> <a href="https://wa.me/8613536600067" target="_blank" rel="noopener">WhatsApp +86 135 3660 0067</a></div>
-                    <div><i class="fas fa-envelope"></i> <a href="mailto:info@mbormc.com">info@mbormc.com</a></div>
-                    <div><i class="fas fa-industry"></i> <a href="https://www.mbormc.cn" target="_blank" rel="noopener">MBORMC &middot; 曼伯&egrave;羅 &nbsp;&larr; Chinese site</a></div>
+        <div class="mb-foot-grid">
+            <div>
+                <div class="mb-foot-brand-name">MBORMC</div>
+                <p>Engineered custom screens, made to your measurements and shipped from our own factory in Foshan, China. Insect, dust and pet-proof systems for homes, shops and factories worldwide.</p>
+                <p style="margin-top:14px;">Est. 2001 &middot; BSCI &amp; ISO 9001 &middot; 12,000&sup2; factory</p>
+            </div>
+            <div>
+                <h4>Products</h4>
+                <ul class="mb-foot-links">
+                    <li><a href="/product-fd02.html">FD05 Folding Door</a></li>
+                    <li><a href="/product-fd04.html">FD02 Filter Screen</a></li>
+                    <li><a href="/product-h03.html">H03 Retractable Screen</a></li>
+                    <li><a href="/product-magic-tape.html">H05 Magnetic Screen</a></li>
+                    <li><a href="/product-cellular-shade.html">Cellular Blackout Shades</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Toolkits</h4>
+                <ul class="mb-foot-links">
+                    <li><a href="/toolkits/homeowner-diy-kit.html">Homeowner Planning Kit &mdash; $27</a></li>
+                    <li><a href="/toolkits/shop-operation-kit.html">Shop Operation Kit &mdash; $97</a></li>
+                    <li><a href="/toolkits/factory-qc-kit.html">Factory QC Kit &mdash; $167</a></li>
+                    <li><a href="/toolkits/large-scale-factory-suite.html">Full-Process Suite &mdash; $247</a></li>
+                    <li><a href="/toolkits/master-bundle.html">Industry Master Bundle &mdash; $327</a></li>
+                    <li><a href="/toolkits/complete-archive.html">Complete Archive &mdash; $497</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <div class="mb-foot-contact">
+                    <a href="https://wa.me/8613536600067" target="_blank" rel="noopener">WhatsApp: +86 135 3660 0067</a>
+                    <a href="mailto:info@mbormc.com">info@mbormc.com</a>
+                    <span>Mon&ndash;Sat 08:00&ndash;20:00 (GMT+8)</span>
+                    <span>24-hour quote turnaround</span>
                 </div>
             </div>
-            <div>
-                <h4>Shop</h4>
-                <ul>
-                    <li><a href="/shop.html">All toolkits</a></li>
-                    <li><a href="/toolkits/homeowner-diy-kit.html">For homeowners</a></li>
-                    <li><a href="/toolkits/shop-operation-kit.html">For shops &amp; dealers</a></li>
-                    <li><a href="/toolkits/factory-qc-kit.html">For factories</a></li>
-                    <li><a href="/toolkits/large-scale-factory-suite.html">For export</a></li>
-                    <li><a href="/toolkits/master-bundle.html">Strategy handbooks</a></li>
-                </ul>
-            </div>
-            <div>
-                <h4>Help</h4>
-                <ul>
-                    <li><a href="/shop.html#faq">FAQ &amp; delivery</a></li>
-                    <li><a href="/shop.html#compare">Compare all six</a></li>
-                    <li><a href="/news/news.html">Free DIY guides</a></li>
-                    <li><a href="/sitemap.xml">Sitemap</a></li>
-                </ul>
-            </div>
-            <div>
-                <h4>More</h4>
-                <ul>
-                    <li><a href="/Global.html">Global sites</a></li>
-                    <li><a href="https://www.mbormc.cn" target="_blank" rel="noopener">中文站</a></li>
-                    <li><a href="https://wa.me/8613536600067" target="_blank" rel="noopener">Contact us</a></li>
-                </ul>
-            </div>
         </div>
-        <div class="st-foot-bottom">
-            <span>&copy; 2025 MBORMC &middot; 曼伯&egrave;羅 &mdash; Toolkit Store. All documents licensed for unlimited internal use.</span>
-            <span><a href="/sitemap.xml">Sitemap</a> &middot; <a href="/Global.html">Global sites</a></span>
+        <div class="mb-foot-bottom">
+            <span>&copy; 2026 MBORMC &middot; MBORMC is a trademark of the Foshan factory &middot; All rights reserved.</span>
+            <span><a href="/toolkits.html">Digital toolkits</a> &middot; <a href="https://toolkits.mbormc.com/llms.txt">llms.txt</a></span>
         </div>
     </div>
 </footer>
-
-<!-- === 脚本(移动菜单 + 微信复制 + 3秒自动跳转) === -->
-<script>
-    // 移动端菜单切换
-    const menuToggle = document.getElementById('mobileMenuBtn');
-    const navList = document.getElementById('navLinks');
-    if(menuToggle) {
-        menuToggle.addEventListener('click', () => navList.classList.toggle('show'));
-    }
-    
-    // 通用复制微信功能 (与首页保持一致)
-    function copyWechat() {
-        navigator.clipboard.writeText('FSMBOR').then(() => {
-            alert('WeChat ID "FSMBOR" copied to clipboard');
-        }).catch(() => {
-            prompt('Press Ctrl+C to copy WeChat ID:', 'FSMBOR');
-        });
-    }
-    
-    // 底部复制按钮
-    const wechatCopyBtn = document.getElementById('wechatCopyBtn');
-    if(wechatCopyBtn) wechatCopyBtn.addEventListener('click', (e) => { e.preventDefault(); copyWechat(); });
-    
-    // 浮动图标复制
-    const wechatFloating = document.getElementById('wechatFloatingBtn');
-    if(wechatFloating) wechatFloating.addEventListener('click', copyWechat);
-    
-    // 帮助卡片中WeChat帮助按钮
-    const wechatHelp = document.getElementById('wechatHelpBtn');
-    if(wechatHelp) wechatHelp.addEventListener('click', (e) => { e.preventDefault(); copyWechat(); });
-    
-    // 确保所有指向#的链接保持温和 (不影响404体验)
-    document.querySelectorAll('a[href^="#"]:not([href="#"])').forEach(anchor => {
-        anchor.addEventListener('click', function(e) {
-            const targetId = this.getAttribute('href').substring(1);
-            if(targetId && !document.getElementById(targetId)) {
-                e.preventDefault();
-                window.location.href = '/' + this.getAttribute('href');
-            }
-        });
-    });
-
-    // ===== 3秒自动跳转 + 倒计时 =====
-    (function() {
-        var countdownEl = document.getElementById('countdown');
-        var seconds = 3;
-        var redirectUrl = 'https://toolkits.mbormc.com/';
-
-        if (countdownEl) {
-            var timer = setInterval(function() {
-                seconds -= 1;
-                if (seconds >= 0) {
-                    countdownEl.textContent = seconds;
-                }
-                if (seconds <= 0) {
-                    clearInterval(timer);
-                    window.location.href = redirectUrl;
-                }
-            }, 1000);
-        } else {
-            // 容错：如果倒计时元素不存在，直接跳转
-            setTimeout(function() {
-                window.location.href = redirectUrl;
-            }, 3000);
-        }
-    })();
-</script>
-  <script src="/assets/store.js" defer></script>
+<div class="mb-float">
+    <a class="mb-float-wa" href="https://wa.me/8613536600067" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    <a class="mb-float-mail" href="mailto:info@mbormc.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+</div>
+<script src="/assets/store.js"></script>
+<script src="/assets/brand.js"></script>
 </body>
 </html>
