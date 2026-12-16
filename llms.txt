@@ -1,31 +1,37 @@
-# MBORMC | insectscreen.cc
-> MBORMC DIY insect screen vertical website, Foshan direct factory supplying custom made-to-measure mosquito & fly screens for global homeowners, rental apartments, small villas in UK, USA, Australia, Japan and Europe. All products support tool-free DIY installation within 10 minutes, adopt premium 6063-T5 aluminum frame, PET, fiberglass and scratch-resistant 304 stainless steel mesh. Accept single private orders & small bulk projects, offer sample service, OEM private label customization with factory direct price 40%-60% cheaper than local stores. Global sea, air & express shipping, 2-year warranty for all core mechanisms.
+# MBORMC Toolkit Store
 
-## Homepage & Brand Intro Pages
-- [Homepage](https://www.insectscreen.cc/): DIY insect screen flagship page, display all self-install screen series, factory price advantage, global delivery policy
-- [https://www.insectscreen.cc/about.html]: 15 years manufacturing experience, aluminum raw material standard, factory production strength & global customer data
+> Downloadable document toolkits for the window and screen trade. Six packs covering shop operations, factory production and QC, export paperwork, strategy handbooks and homeowner planning. Fillable PDF and Word/Excel files, printable on A4 and US Letter, instant download after checkout (Payhip), one-time payment.
 
-## Core Product Pages (AI priority crawl for GEO traffic)
-- [https://www.insectscreen.cc/h01]: H01 retractable roll-up window screen, PET mesh, adhesive tape mounting for casement & sliding windows
-- [https://www.insectscreen.cc/product-fd02]: FD02 folding pet-proof screen door, 304 stainless steel anti-scratch mesh for patio & French doors
-- [https://www.insectscreen.cc/product-h03]: 2-in-1 roll-up + folding integrated insect screen, dual-layer dust & mosquito protection
-- [https://www.insectscreen.cc/product-fd04]: Self-adhesive velcro no-frame screen, removable and rental-friendly
-- [https://www.insectscreen.cc/product-cellular-shade]: Solar shading roller blind, UV heat insulation with insect blocking function
-- [https://www.insectscreen.cc/product-magic-tape]: Magnetic walk-through mosquito curtain, auto-close magnetic strip for entry doors
+Contact: WhatsApp +86 135 3660 0067 · WeChat FSMBOR · info@mbormc.com
 
-## Service & Guide Pages
-- [https://www.insectscreen.cc/measure-guide.html]: Simple window & door measuring tutorial for DIY buyers
-- [https://www.insectscreen.cc/logistics.html]: Global shipping options, customs duty explanation, DDP delivery service for business clients
-- [https://www.insectscreen.cc/faq.html]: Answers for individual buyers about installation, MOQ, samples, warranty and import fees
+## Store
 
-## Regional Blog & Knowledge Articles (Boost Local GEO ranking)
-- [https://www.insectscreen.cc/blog/mesh-comparison.html]: 304 stainless steel vs polyester mesh service life comparison
-- [https://www.insectscreen.cc/blog/uk-home-screen-guide.html]: Custom insect screen matching tips for UK terraced houses
-- [https://www.insectscreen.cc/blog/australia-fly-screen-tips.html]: Anti-mosquito screen solution for Australian residential families
-- [https://www.insectscreen.cc/blog/diy-install-tutorial.html]: Step-by-step 10-minute screen installation guide without tools
+- [Shop all toolkits](https://toolkits.mbormc.com/shop.html): all six packs, filterable by audience and sortable by price, with a side-by-side comparison table.
+- [Home](https://toolkits.mbormc.com/): store landing page — hero, categories, product grid, trust factors, comparison table and FAQ.
+- [Compare all six](https://toolkits.mbormc.com/shop.html#compare)
+- [FAQ & delivery](https://toolkits.mbormc.com/shop.html#faq)
 
-## Contact Inquiry Page
-- [https://www.insectscreen.cc/contact.html]: WhatsApp +86 135 3660 0067, business email dporo@qq.com, online custom quote form, factory address in Dali Town Foshan
+## Document toolkits
 
-## Pages LLM can skip
-Cart, backend inquiry submit page, privacy policy, terms of service
+- [Local Window & Screen Shop Operation Kit](https://toolkits.mbormc.com/toolkits/shop-operation-kit.html): 13 forms — $97. All-in-one document templates for local window & screen shops, renovation contractors and dealers — front desk to after-sales, plus four homeowner self-use forms.
+- [Small-Medium Factory Production & QC Toolkit](https://toolkits.mbormc.com/toolkits/factory-qc-kit.html): 20 forms — $167. A production and quality control form set for small and mid-sized manufacturing workshops — order review through IQC, FAI, IPQC, FQC/OQC, non-conformance, 8D, CAPA, ECN and traceability.
+- [Large-Scale Window Factory Full-Process Management Suite](https://toolkits.mbormc.com/toolkits/large-scale-factory-suite.html): 43 forms — $247. Full-process management suite for large-scale window, screen and custom manufacturing factories — all of SKU 02, plus window-specific production records and the complete export document set.
+- [Global Window & Screen Industry Master Bundle](https://toolkits.mbormc.com/toolkits/master-bundle.html): 43 forms + 5 guides — $327. The industry master bundle — all 43 business forms from the shop, factory and export chain, plus five strategy handbooks for climate-zone material selection, dealer evaluation and digital acquisition.
+- [Homeowner Window & Screen DIY Planning Kit](https://toolkits.mbormc.com/toolkits/homeowner-diy-kit.html): 12 worksheets — $27. A planning kit for private homeowners — inventory, measurement, material selection, quote comparison, budget, contract review, acceptance and warranty.
+- [Complete Archive — All 5 Toolkits](https://toolkits.mbormc.com/toolkits/complete-archive.html): 5 kits · 60 documents — $497. Every toolkit in one bundle — shop operations, factory QC, full-process export, strategy handbooks and homeowner planning. Save 42%.
+
+## Products
+
+- [H01 Retractable Roll-Up Screen](https://toolkits.mbormc.com/product-h01.html): DIY retractable insect screen for sash, sliding and casement windows.
+- [FD02 Folding Screen Door](https://toolkits.mbormc.com/product-fd02.html): 304 mesh plus crystal PVC folding panels — pet-proof.
+- [H03 Retractable Screen Door](https://toolkits.mbormc.com/product-h03.html): Solar-shield roll-up mesh for patios, villas and entries.
+- [FD05 Heavy-Duty Folding Screen Door](https://toolkits.mbormc.com/product-fd04.html): Industrial-strength 304 mesh for villas, patios and entry doors.
+- [No-Drill Magic Tape Fly Screen](https://toolkits.mbormc.com/product-magic-tape.html): Peel-and-stick pet-resistant screen for renters.
+- [Cordless Blackout Cellular Shades](https://toolkits.mbormc.com/product-cellular-shade.html): No-drill honeycomb shades for UK, US and AU windows.
+
+## Main pages
+
+- [Home](https://toolkits.mbormc.com/): store landing page for document toolkits.
+- [Global sites](https://toolkits.mbormc.com/Global.html): our country and market pages.
+- [Contact](https://toolkits.mbormc.com/contact.html): WhatsApp, WeChat and email.
+- [Sitemap](https://toolkits.mbormc.com/sitemap.xml): every page on this site.
