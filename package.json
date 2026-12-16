@@ -1,0 +1,10 @@
+{
+  "name": "mbormc-toolkit-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static site for MBORMC Toolkit Store. No build step required - assets are served as-is.",
+  "scripts": {
+    "build": "echo \"Static site - no build step. Output directory is the repository root.\" && ls -1 | head -20",
+    "dev": "npx wrangler pages dev ."
+  }
+}
