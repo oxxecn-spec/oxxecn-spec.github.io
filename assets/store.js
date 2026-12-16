@@ -8,15 +8,20 @@
     var CART_KEY = 'mbormc_cart_v1';
     var STORE_BASE = 'https://store.mbormc.com';
 
-    /* ---------------- 商品数据（与页面价格同源） ---------------- */
-    var CATALOG = [
-        { slug: 'homeowner-diy-kit', code: 'SKU 05', name: 'Homeowner Window & Screen DIY Planning Kit', price: 27,  badge: 'For homeowners', count: '12 worksheets', img: '/images/toolkits/homeowner-diy-kit.webp', buy: 'https://payhip.com/buy?link=PiEtl', cat: 'homeowner' },
-        { slug: 'shop-operation-kit', code: 'SKU 01', name: 'Local Window & Screen Shop Operation Kit', price: 97,  badge: 'Start here', count: '13 forms', img: '/images/toolkits/shop-operation-kit.webp', buy: 'https://payhip.com/buy?link=ASu9w', cat: 'shop' },
-        { slug: 'factory-qc-kit', code: 'SKU 02', name: 'Small-Medium Factory Production & QC Toolkit', price: 167, badge: 'ISO quality', count: '20 forms', img: '/images/toolkits/factory-qc-kit.webp', buy: 'https://payhip.com/buy?link=K1qh2', cat: 'factory' },
-        { slug: 'large-scale-factory-suite', code: 'SKU 03', name: 'Large-Scale Window Factory Full-Process Management Suite', price: 247, badge: 'For export', count: '43 forms', img: '/images/toolkits/large-scale-factory-suite.webp', buy: 'https://payhip.com/buy?link=rYKV0', cat: 'factory' },
-        { slug: 'master-bundle', code: 'SKU 04', name: 'Global Window & Screen Industry Master Bundle', price: 327, badge: 'Best value', count: '43 forms + 5 guides', img: '/images/toolkits/master-bundle.webp', buy: 'https://payhip.com/buy?link=lyNP6', cat: 'bundle' },
-        { slug: 'complete-archive', code: 'SKU 06', name: 'Complete Archive — All 5 Toolkits', price: 497, badge: 'All 5 · save 42%', count: '5 kits · 60 documents', img: '/images/toolkits/complete-archive.webp', buy: 'https://payhip.com/buy?link=mw13Z', cat: 'bundle' }
-    ];
+    /* ---------------- 商品数据（与页面价格同源） ----------------
+       唯一数据源：/data/catalog.js
+       若该脚本未加载成功，回退到内联副本，保证商城始终可用。
+    */
+    var CATALOG = (window.MBORMC_CATALOG && window.MBORMC_CATALOG.length)
+        ? window.MBORMC_CATALOG
+        : [
+            { slug: 'homeowner-diy-kit', code: 'SKU 05', name: 'Homeowner Window & Screen DIY Planning Kit', price: 27,  badge: 'For homeowners', count: '12 worksheets', img: '/images/toolkits/homeowner-diy-kit.webp', buy: 'https://payhip.com/buy?link=PiEtl', cat: 'homeowner' },
+            { slug: 'shop-operation-kit', code: 'SKU 01', name: 'Local Window & Screen Shop Operation Kit', price: 97,  badge: 'Start here', count: '13 forms', img: '/images/toolkits/shop-operation-kit.webp', buy: 'https://payhip.com/buy?link=ASu9w', cat: 'shop' },
+            { slug: 'factory-qc-kit', code: 'SKU 02', name: 'Small-Medium Factory Production & QC Toolkit', price: 167, badge: 'ISO quality', count: '20 forms', img: '/images/toolkits/factory-qc-kit.webp', buy: 'https://payhip.com/buy?link=K1qh2', cat: 'factory' },
+            { slug: 'large-scale-factory-suite', code: 'SKU 03', name: 'Large-Scale Window Factory Full-Process Management Suite', price: 247, badge: 'For export', count: '43 forms', img: '/images/toolkits/large-scale-factory-suite.webp', buy: 'https://payhip.com/buy?link=rYKV0', cat: 'factory' },
+            { slug: 'master-bundle', code: 'SKU 04', name: 'Global Window & Screen Industry Master Bundle', price: 327, badge: 'Best value', count: '43 forms + 5 guides', img: '/images/toolkits/master-bundle.webp', buy: 'https://payhip.com/buy?link=lyNP6', cat: 'bundle' },
+            { slug: 'complete-archive', code: 'SKU 06', name: 'Complete Archive — All 5 Toolkits', price: 497, badge: 'All 5 · save 42%', count: '5 kits · 60 documents', img: '/images/toolkits/complete-archive.webp', buy: 'https://payhip.com/buy?link=mw13Z', cat: 'bundle' }
+        ];
 
     function bySlug(slug) {
         for (var i = 0; i < CATALOG.length; i++) {

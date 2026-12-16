@@ -1,0 +1,14 @@
+{
+  "name": "mbormc-store-ads",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MBORMC Toolkits 商城广告素材生成器 — 一份商品数据 → 6 样式 × 6 平台格式",
+  "scripts": {
+    "build:ads": "node tools/build-ads.js --images",
+    "build:ads:fast": "node tools/build-ads.js",
+    "ads:one": "node tools/build-ads.js --images --only="
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
